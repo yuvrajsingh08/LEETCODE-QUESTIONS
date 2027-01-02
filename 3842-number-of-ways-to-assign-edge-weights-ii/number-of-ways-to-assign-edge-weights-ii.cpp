@@ -88,6 +88,7 @@ public:
             if (d == 0) {
                 ans.push_back(0);
             } else {
+                // simple total possiblity -> 2^n (half odd and half even) so 2^(n-1) odd
                 ans.push_back(power[d - 1]);
             }
         }
